@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Império Floricultura & Decorações | Melhor Floricultura em Manaus - AM</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Império Floricultura & Decorações — A melhor floricultura de Manaus. Buquês premium, arranjos sofisticados, rosas colombianas e boxes de flores. Entrega especial em toda Manaus. ⭐ +5 mil avaliações no Google.">
+    <meta name="keywords" content="floricultura manaus, flores manaus, buquê manaus, arranjo de flores manaus, rosas manaus, floricultura em manaus, entrega de flores manaus, presente de flores manaus, box de flores manaus, decoração com flores manaus, melhor floricultura manaus, império floricultura">
+    <meta name="author" content="Império Floricultura & Decorações">
+    <meta name="robots" content="index, follow">
+    <meta name="geo.region" content="BR-AM">
+    <meta name="geo.placename" content="Manaus">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Império Floricultura & Decorações | Flores Premium em Manaus">
+    <meta property="og:description" content="Transformamos sentimentos em flores inesquecíveis. Buquês, arranjos e boxes premium com entrega especial em Manaus.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://imperiofloricultura.com.br">
+
+    <!-- Google Fonts — Distinctive pairing -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Schema.org Structured Data for Local Business -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Florist",
+        "name": "Império Floricultura & Decorações",
+        "image": "",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "R. Ibiara, 27 - Nova Cidade",
+            "addressLocality": "Manaus",
+            "addressRegion": "AM",
+            "addressCountry": "BR"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": -3.0719,
+            "longitude": -60.0217
+        },
+        "url": "https://imperiofloricultura.com.br",
+        "telephone": "+5595981075842",
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "5094"
+        },
+        "priceRange": "$$"
+    }
+    </script>
+</head>
+
+<body>
+
+    <!-- Purchase Action Modal -->
+    <div class="action-modal-overlay" id="action-overlay"></div>
+    <div class="action-modal" id="action-modal">
+        <i class="ph ph-check-circle" style="font-size: 3.5rem; color: var(--c-gold);"></i>
+        <h3 style="margin-top: 1rem; font-size: 1.5rem;">Adicionado com Sucesso!</h3>
+        <p style="color: #666; margin-top: 0.5rem;">O que você deseja fazer agora?</p>
+        <div class="modal-btns">
+            <button class="btn btn-primary" id="btn-go-to-cart">Ver Meus Pedidos</button>
+            <button class="btn btn-outline" id="btn-continue">Continuar Explorando</button>
+        </div>
+    </div>
+
+    <!-- Cart Overlay & Sidebar -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <aside class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Meus Pedidos</h3>
+            <button class="close-cart"><i class="ph ph-x"></i></button>
+        </div>
+        <div class="cart-items-list">
+            <div class="empty-cart-msg">
+                <i class="ph ph-flower-lotus" style="font-size: 3rem; opacity: 0.3;"></i>
+                <p>Nenhum arranjo selecionado ainda.</p>
+                <a href="produtos.html" class="link-editorial" style="font-size: 1rem; margin-top: 1rem;">Ver
+                    coleções</a>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <p style="margin-bottom: 1rem; display: flex; justify-content: space-between;"><strong>Total:</strong>
+                <span>R$ 0,00</span>
+            </p>
+            <a href="https://wa.me/5595981075842" class="btn btn-primary" style="width: 100%;">Finalizar Pedido no
+                WhatsApp</a>
+        </div>
+    </aside>
+
+    <!-- Floating Glassmorphism Navbar -->
+    <header class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo" aria-label="Império Floricultura - Página Inicial">
+                <img src="imagem do site/281946845_1067602400501534_8798175910041126167_n.jpg" alt="Império Floricultura & Decorações - Logo" class="logo-img">
+                <span class="logo-text">Império <span class="logo-accent">Floricultura</span></span>
+            </a>
+
+            <nav class="nav-pill" aria-label="Navegação principal">
+                <a href="index.html" class="nav-link active">Início</a>
+                <a href="#about" class="nav-link">Sobre</a>
+                <a href="produtos.html" class="nav-link">Coleções</a>
+                <a href="#steps" class="nav-link">Pedidos</a>
+                <a href="#depoimentos" class="nav-link">Avaliações</a>
+                <a href="https://wa.me/5595981075842" target="_blank" class="nav-link mobile-only-link"><i class="ph ph-whatsapp-logo"></i> WhatsApp</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#" class="cart-icon" aria-label="Carrinho de Compras">
+                    <i class="ph ph-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <a href="https://wa.me/5595981075842" target="_blank" class="btn btn-cta-nav" aria-label="Fale conosco no WhatsApp">
+                    <i class="ph ph-whatsapp-logo"></i> <span>WhatsApp</span>
+                </a>
+            </div>
+            
+            <button class="mobile-nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-nav">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Toggle -->
+    <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- Full-Screen Hero Section -->
+    <section class="hero-fullscreen" id="home">
+        <!-- Parallax Background Video -->
+        <div class="hero-bg-wrapper" id="hero-bg">
+            <video autoplay loop muted playsinline class="hero-video">
+                <source src="imagem do site/3805776-hd_1920_1080_25fps.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+
+        <!-- Floating Decorative Elements -->
+        <div class="hero-float-element float-1"></div>
+        <div class="hero-float-element float-2"></div>
+
+        <div class="hero-content-center">
+            <div class="hero-tagline reveal-up blur-reveal" style="transition-delay: 0.1s">
+                <span class="tagline-line"></span>
+                <span>Flores & Emoções</span>
+                <span class="tagline-line"></span>
+            </div>
+
+            <h1 class="hero-main-title reveal-up blur-reveal" style="transition-delay: 0.3s">
+                Flores que transformam<br><em>momentos especiais</em>
+            </h1>
+
+            <p class="hero-desc reveal-up blur-reveal" style="transition-delay: 0.5s">
+                Arranjos premium, buquês sofisticados e presentes especiais — entrega em toda Manaus.
+            </p>
+
+            <div class="hero-cta-group reveal-up blur-reveal" style="transition-delay: 0.6s">
+                <a href="produtos.html" class="btn btn-hero-primary">
+                    <i class="ph ph-flower-lotus"></i> Ver Coleções Especiais
+                </a>
+                <a href="https://wa.me/5595981075842" target="_blank" class="btn btn-hero-secondary">
+                    <i class="ph ph-whatsapp-logo"></i> Fazer Pedido Agora
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Marquee Strip -->
+    <section class="benefits-strip">
+        <div class="marquee-track">
+            <div class="marquee-content">
+                <span class="marquee-item"><i class="ph-fill ph-flower-lotus"></i> Flores Premium</span>
+                <span class="marquee-dot">✦</span>
+                <span class="marquee-item"><i class="ph-fill ph-truck"></i> Entrega em Manaus</span>
+                <span class="marquee-dot">✦</span>
+                <span class="marquee-item"><i class="ph-fill ph-whatsapp-logo"></i> Atendimento Humanizado</span>
+                <span class="marquee-dot">✦</span>
+                <span class="marquee-item"><i class="ph-fill ph-star"></i> 5 Mil Avaliações</span>
+                <span class="marquee-dot">✦</span>
+                <span class="marquee-item"><i class="ph-fill ph-gift"></i> Presentes Especiais</span>
+                <span class="marquee-dot">✦</span>
+                <span class="marquee-item"><i class="ph-fill ph-flower-lotus"></i> Flores Premium</span>
+                <span class="marquee-dot">✦</span>
+                <span class="marquee-item"><i class="ph-fill ph-truck"></i> Entrega em Manaus</span>
+                <span class="marquee-dot">✦</span>
+                <span class="marquee-item"><i class="ph-fill ph-whatsapp-logo"></i> Atendimento Humanizado</span>
+                <span class="marquee-dot">✦</span>
+                <span class="marquee-item"><i class="ph-fill ph-star"></i> 5 Mil Avaliações</span>
+                <span class="marquee-dot">✦</span>
+                <span class="marquee-item"><i class="ph-fill ph-gift"></i> Presentes Especiais</span>
+                <span class="marquee-dot">✦</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section: Editorial Layout -->
+    <section class="about-editorial section-padding" id="about">
+        <div class="container about-grid">
+            <div class="about-text-col reveal-left">
+                <span class="section-badge"><span class="badge-icon">✦</span> Sobre Nós</span>
+                <h2 class="editorial-title">Flores que tornam momentos <em>inesquecíveis</em>.</h2>
+                <!-- Mobile Images (between title and text) -->
+                <div class="about-img-col-mobile">
+                    <div class="img-frame frame-1 reveal-up" style="transition-delay: 0.2s">
+                        <img src="imagem do site/Captura de tela 2026-05-08 125636.png" alt="Arranjo floral premium - Império Floricultura Manaus" class="img-fluid parallax-img">
+                    </div>
+                    <div class="img-frame frame-2 reveal-up" style="transition-delay: 0.4s">
+                        <img src="imagem do site/Captura de tela 2026-05-08 125644.png" alt="Buquê de rosas - Floricultura em Manaus" class="img-fluid parallax-img">
+                    </div>
+                </div>
+                <div class="editorial-divider"></div>
+                <p class="editorial-p">Na Império Floricultura & Decorações, cada arranjo é criado para transmitir
+                    emoção, carinho e elegância. Trabalhamos com flores selecionadas, apresentações sofisticadas e
+                    atendimento personalizado para transformar cada entrega em uma experiência especial.</p>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">5.094+</span>
+                        <span class="stat-label">Avaliações 5★</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">25k+</span>
+                        <span class="stat-label">Seguidores</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">10k+</span>
+                        <span class="stat-label">Entregas</span>
+                    </div>
+                </div>
+                <a href="https://wa.me/5595981075842" class="btn btn-primary" style="margin-top: 2.5rem;">
+                    <i class="ph ph-whatsapp-logo"></i> Fazer Pedido no WhatsApp
+                </a>
+            </div>
+            <div class="about-img-col about-img-desktop">
+                <div class="img-frame frame-1 reveal-up" style="transition-delay: 0.2s">
+                    <img src="imagem do site/Captura de tela 2026-05-08 125636.png" alt="Arranjo floral premium - Império Floricultura Manaus"
+                        class="img-fluid parallax-img">
+                </div>
+                <div class="img-frame frame-2 reveal-up" style="transition-delay: 0.4s">
+                    <img src="imagem do site/Captura de tela 2026-05-08 125644.png" alt="Buquê de rosas - Floricultura em Manaus"
+                        class="img-fluid parallax-img">
+                </div>
+                <div class="about-accent-shape"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catalog Section: High-End Grid -->
+    <section class="catalog-premium section-padding" id="catalog">
+        <div class="container">
+            <div class="section-header reveal-up text-center">
+                <span class="section-badge"><span class="badge-icon">✦</span> Destaques</span>
+                <h2 class="editorial-title">Coleções <em>Especiais</em></h2>
+                <p class="section-subtitle">Buquês, rosas e arranjos criados para surpreender.</p>
+            </div>
+
+            <div class="premium-grid">
+                <!-- Product 1 -->
+                <article class="premium-card reveal-up">
+                    <div class="card-image-box product-image-wrapper">
+                        <img src="imagen do productos/Captura de tela 2026-05-08 125649.png" alt="Buquê Elegance - Rosas Premium Manaus"
+                            class="img-fluid product-actual-img">
+                        <div class="card-overlay">
+                            <button class="btn btn-card-buy buy-btn">Quero Esse <i
+                                    class="ph ph-heart"></i></button>
+                        </div>
+                        <span class="card-tag">Bestseller</span>
+                    </div>
+                    <div class="card-info">
+                        <h3>Buquê Elegance</h3>
+                        <p class="color-desc">Rosas Premium</p>
+                        <p class="price-tag">R$ 1,00</p>
+                    </div>
+                </article>
+
+                <!-- Product 2 -->
+                <article class="premium-card reveal-up" style="transition-delay: 0.1s">
+                    <div class="card-image-box product-image-wrapper">
+                        <img src="imagen do productos/Captura de tela 2026-05-08 125656.png" alt="Box Romântico - Presente Especial Manaus"
+                            class="img-fluid product-actual-img">
+                        <div class="card-overlay">
+                            <button class="btn btn-card-buy buy-btn">Quero Esse <i
+                                    class="ph ph-heart"></i></button>
+                        </div>
+                        <span class="card-tag">Romântico</span>
+                    </div>
+                    <div class="card-info">
+                        <h3>Box Romântico</h3>
+                        <p class="color-desc">Presente Especial</p>
+                        <p class="price-tag">R$ 1,00</p>
+                    </div>
+                </article>
+
+                <!-- Product 3 -->
+                <article class="premium-card reveal-up" style="transition-delay: 0.2s">
+                    <div class="card-image-box product-image-wrapper">
+                        <img src="imagen do productos/Captura de tela 2026-05-08 125702.png" alt="Arranjo Imperial - Decoração Sofisticada Manaus"
+                            class="img-fluid product-actual-img">
+                        <div class="card-overlay">
+                            <button class="btn btn-card-buy buy-btn">Quero Esse <i
+                                    class="ph ph-heart"></i></button>
+                        </div>
+                        <span class="card-tag">Premium</span>
+                    </div>
+                    <div class="card-info">
+                        <h3>Arranjo Imperial</h3>
+                        <p class="color-desc">Decoração Sofisticada</p>
+                        <p class="price-tag">R$ 1,00</p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="catalog-footer text-center reveal-up" style="margin-top: 3rem;">
+                <a href="produtos.html" class="btn btn-outline btn-large">Ver Catálogo Completo <i class="ph ph-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section section-padding" id="depoimentos">
+        <div class="container">
+            <div class="section-header reveal-up text-center">
+                <span class="section-badge"><span class="badge-icon">✦</span> Depoimentos</span>
+                <h2 class="editorial-title">O que nossas <em>clientes dizem</em></h2>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal-up">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p>"Entrega na hora certa, flores maravilhosas e atendimento impecável. Super recomendo!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MS</div>
+                        <div>
+                            <strong>Mariana S.</strong>
+                            <span>via Google</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal-up" style="transition-delay: 0.1s">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p>"Melhor floricultura de Manaus! Sempre compro aqui e nunca me decepcionam. Arranjos perfeitos."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AC</div>
+                        <div>
+                            <strong>Ana Clara R.</strong>
+                            <span>via Instagram</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal-up" style="transition-delay: 0.2s">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p>"Minha esposa amou o buquê! O carinho na entrega fez toda a diferença. Nota 10!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RF</div>
+                        <div>
+                            <strong>Rafael F.</strong>
+                            <span>via Google</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Order - Steps -->
+    <section class="how-to-buy section-padding" id="steps">
+        <div class="container">
+            <div class="section-header reveal-up text-center">
+                <span class="section-badge"><span class="badge-icon">✦</span> Simples & Rápido</span>
+                <h2 class="editorial-title">Como Fazer seu <em>Pedido</em></h2>
+            </div>
+
+            <div class="steps-grid reveal-up">
+                <div class="step-card">
+                    <div class="step-icon">
+                        <i class="ph ph-flower-tulip"></i>
+                        <span class="step-num">01</span>
+                    </div>
+                    <h3>Escolha o Arranjo</h3>
+                    <p>Navegue pelas nossas coleções e escolha o arranjo perfeito para a ocasião.</p>
+                </div>
+                <div class="step-connector"><i class="ph ph-arrow-right"></i></div>
+                <div class="step-card">
+                    <div class="step-icon">
+                        <i class="ph ph-whatsapp-logo"></i>
+                        <span class="step-num">02</span>
+                    </div>
+                    <h3>Finalize pelo WhatsApp</h3>
+                    <p>Envie seu pedido de forma rápida e personalizada diretamente no WhatsApp.</p>
+                </div>
+                <div class="step-connector"><i class="ph ph-arrow-right"></i></div>
+                <div class="step-card">
+                    <div class="step-icon">
+                        <i class="ph ph-gift"></i>
+                        <span class="step-num">03</span>
+                    </div>
+                    <h3>Receba com Carinho</h3>
+                    <p>Entregamos com cuidado no endereço desejado em toda Manaus.</p>
+                </div>
+            </div>
+
+            <div class="text-center reveal-up" style="margin-top: 3rem;">
+                <a href="https://wa.me/5595981075842" class="btn btn-primary btn-large">
+                    <i class="ph ph-whatsapp-logo"></i> Fazer Pedido Agora
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer-premium">
+        <!-- Google Maps Embed - Manaus -->
+        <div class="footer-map-section">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3984.0!2d-60.0217!3d-3.0719!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sR.%20Ibiara%2C%2027%20-%20Nova%20Cidade%2C%20Manaus%20-%20AM!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr"
+                width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade" class="google-map-embed"
+                title="Localização Império Floricultura em Manaus"></iframe>
+        </div>
+
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo footer-logo">
+                    Império <span class="logo-accent">Floricultura</span>
+                </a>
+                <p class="brand-mission">Criando experiências inesquecíveis através de flores sofisticadas e momentos
+                    especiais.</p>
+                <div class="social-links-premium">
+                    <a href="https://www.instagram.com/imperiofloricultura/" target="_blank" aria-label="Instagram"><i
+                            class="ph ph-instagram-logo"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="ph ph-facebook-logo"></i></a>
+                    <a href="https://wa.me/5595981075842" aria-label="WhatsApp"><i class="ph ph-whatsapp-logo"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4>Menu</h4>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="#about">Sobre</a></li>
+                    <li><a href="produtos.html">Coleções</a></li>
+                    <li><a href="https://wa.me/5595981075842">Suporte</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Contato</h4>
+                <div class="contact-card">
+                    <i class="ph ph-map-pin"></i>
+                    <div>
+                        <strong>Manaus - AM</strong><br>
+                        R. Ibiara, 27 — Nova Cidade
+                    </div>
+                </div>
+                <div class="contact-card mt-2">
+                    <i class="ph ph-whatsapp-logo"></i>
+                    <div>
+                        <strong>WhatsApp</strong><br>
+                        <a href="https://wa.me/5595981075842" style="color:var(--c-surface);">+55 (95)
+                            98107-5842</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container flex-bottom">
+                <p>&copy; 2026 Império Floricultura & Decorações. Venda sob encomenda.</p>
+                <div class="legal-links">
+                    <a href="#">Privacidade</a>
+                    <a href="https://www.instagram.com/imperiofloricultura/" target="_blank">Instagram</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/5595981075842" target="_blank" class="floating-whatsapp" aria-label="Contato WhatsApp">
+        <i class="ph-fill ph-whatsapp-logo"></i>
+    </a>
+
+    <!-- Link JS -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
